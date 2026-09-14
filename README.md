@@ -15,13 +15,13 @@ Currently working on AI/ML-based enterprise systems, real-time data pipelines, L
 
 # About Me
 
-- 🎓 Computer Engineering Graduate
-- 💻 Python Backend Developer
-- 🤖 AI & Machine Learning Enthusiast
-- ⚡ Working on scalable AI-powered systems
-- 🧠 Interested in LLMs, NLP, Automation & Intelligent Products
-- 🐳 Learning Advanced DevOps & Cloud Technologies
-- 🚀 Passionate about solving real-world problems using technology
+-  Computer Engineering Graduate
+-  Python Backend Developer
+-  AI & Machine Learning Enthusiast
+-  Working on scalable AI-powered systems
+-  Interested in LLMs, NLP, Automation & Intelligent Products
+-  Learning Advanced DevOps & Cloud Technologies
+-  Passionate about solving real-world problems using technology
 
 ---
 
