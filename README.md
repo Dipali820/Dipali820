@@ -3,9 +3,9 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/Dipali820/Dipali820/refs/heads/main/download%20(1).jfif" alt="Banner" width="100%" /> 
 </p>
-# Hi 👋, I'm Dipali Tompe
+# Hello, I'm Dipali Tompe
 
-## 🚀 AI/ML Engineer | Python Developer | Django & FastAPI Developer
+##  AI/ML Engineer | Python Developer | Django & FastAPI Developer
 
 Passionate Computer Engineering graduate focused on building scalable AI-powered applications, backend systems, and real-time machine learning solutions using Python, Django, FastAPI, and modern DevOps tools.
 
@@ -13,7 +13,7 @@ Currently working on AI/ML-based enterprise systems, real-time data pipelines, L
 
 ---
 
-# 💫 About Me
+# About Me
 
 - 🎓 Computer Engineering Graduate
 - 💻 Python Backend Developer
@@ -25,15 +25,15 @@ Currently working on AI/ML-based enterprise systems, real-time data pipelines, L
 
 ---
 
-# 🛠️ Tech Stack
+#  Tech Stack
 
-## 👨‍💻 Languages
+##  Languages
 - Python
 - SQL
 - HTML
 - CSS
 
-## ⚙️ Frameworks & Backend
+##  Frameworks & Backend
 - Django
 - FastAPI
 - Flask
@@ -51,10 +51,10 @@ Currently working on AI/ML-based enterprise systems, real-time data pipelines, L
 - Matplotlib
 - Seaborn
 
-## ☁️ DevOps & Tools
+##  DevOps & Tools
 - Docker
-- Kubernetes (Basic)
-- Jenkins (Basic)
+- Kubernetes 
+- Jenkins 
 - Apache Airflow
 - Git & GitHub
 - Linux
@@ -63,9 +63,9 @@ Currently working on AI/ML-based enterprise systems, real-time data pipelines, L
 
 ---
 
-# 💼 Experience
+#  Experience
 
-## 🚀 Graduate Associate Trainee — MOH SoftTech
+##  Graduate Associate Trainee — MOH SoftTech
 📍 Hyderabad | Aug 2025 – Present
 
 - Working on AI/ML-based enterprise systems using Python, Django & FastAPI
@@ -76,7 +76,7 @@ Currently working on AI/ML-based enterprise systems, real-time data pipelines, L
 
 ---
 
-## 📊 Data Science Intern — AD Infocom Systems
+##  Data Science Intern — AD Infocom Systems
 📍 Nagpur | Aug 2024 – Jan 2025
 
 - Worked on data analysis & machine learning workflows
@@ -86,7 +86,7 @@ Currently working on AI/ML-based enterprise systems, real-time data pipelines, L
 
 ---
 
-# 🚀 Featured Projects
+#  Featured Projects
 
 ## 🔹 Financial Transaction Fraud Detection System
 
@@ -218,8 +218,6 @@ Developed an AI-powered multi-domain profile builder supporting insurance, healt
 
 ---
 
-# ✨ Motto
 
-> “Consistency, learning, and execution create opportunities.”
 
 ```
