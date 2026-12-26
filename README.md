@@ -3,221 +3,89 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/Dipali820/Dipali820/refs/heads/main/download%20(1).jfif" alt="Banner" width="100%" /> 
 </p>
-# Hello, I'm Dipali Tompe
+# Dipali Tompe
 
-##  AI/ML Engineer | Python Developer | Django & FastAPI Developer
+**Python Software Engineer | Backend Development | AI/ML | Generative AI**
 
-Passionate Computer Engineering graduate focused on building scalable AI-powered applications, backend systems, and real-time machine learning solutions using Python, Django, FastAPI, and modern DevOps tools.
+Hyderabad, India
 
-Currently working on AI/ML-based enterprise systems, real-time data pipelines, LLM integrations, and intelligent automation platforms.
+## About Me
 
----
+I am a Software Engineer with 1+ year of experience in Python development, backend engineering, API integration, and AI/ML-based applications.
 
-# About Me
+I have experience working with Python, Django, FastAPI, REST APIs, SQL, and Generative AI concepts. I am interested in building scalable backend applications, AI-powered solutions, and microservices-based systems.
 
--  Computer Engineering Graduate
--  Python Backend Developer
--  AI & Machine Learning Enthusiast
--  Working on scalable AI-powered systems
--  Interested in LLMs, NLP, Automation & Intelligent Products
--  Learning Advanced DevOps & Cloud Technologies
--  Passionate about solving real-world problems using technology
+## Technical Skills
 
----
+**Programming Languages:** Python, SQL
 
-#  Tech Stack
+**Backend Development:** Django, Django REST Framework, FastAPI, REST APIs, Microservices-Based Architecture
 
-##  Languages
-- Python
-- SQL
-- HTML
-- CSS
+**AI and Machine Learning:** Machine Learning, Pandas, NumPy, Scikit-learn, Generative AI, Large Language Models, Prompt Engineering, AI Agents
 
-##  Frameworks & Backend
-- Django
-- FastAPI
-- Flask
-- Django REST Framework (DRF)
-- REST APIs
+**Databases:** SQL, MongoDB
 
-## 🤖 AI / Machine Learning
-- Machine Learning
-- Data Analysis
-- Pandas
-- NumPy
-- NLP
-- LLMs
-- Prompt Engineering
-- Matplotlib
-- Seaborn
+**Tools:** Git, GitHub, Docker, Jenkins, Postman, Jupyter Notebook
 
-##  DevOps & Tools
-- Docker
-- Kubernetes 
-- Jenkins 
-- Apache Airflow
-- Git & GitHub
-- Linux
-- Postman
-- Jupyter Notebook
+## Professional Experience
 
----
+### Software Engineer | MOH SoftTech, Hyderabad
+September 2025 – Present
 
-#  Experience
+- Working on Python-based backend application development.
+- Contributing to application development in a microservices-based architecture.
+- Working on REST API integration and backend workflows.
+- Involved in debugging, testing, and improving application functionality.
+- Collaborating with team members to understand requirements and deliver software solutions.
 
-##  Graduate Associate Trainee — MOH SoftTech
-📍 Hyderabad | Aug 2025 – Present
+### Data Science Intern | AD Infocom Systems, Nagpur
+August 2024 – January 2025
 
-- Working on AI/ML-based enterprise systems using Python, Django & FastAPI
-- Developing scalable backend architectures and REST APIs
-- Building LLM-powered features and intelligent automation systems
-- Managing data workflows using Apache Airflow
-- Performing data preprocessing, model validation & analysis
+- Worked on Python-based data analysis and machine learning tasks.
+- Performed data preprocessing and exploratory data analysis.
+- Applied machine learning concepts to practical datasets.
+- Worked with Python libraries for data manipulation and analysis.
 
----
+## Featured Projects
 
-##  Data Science Intern — AD Infocom Systems
-📍 Nagpur | Aug 2024 – Jan 2025
+### MOHSaic
 
-- Worked on data analysis & machine learning workflows
-- Performed EDA, data cleaning, preprocessing & visualization
-- Built ML models using Python libraries
-- Collaborated with teams to generate business insights
+Worked on a healthcare-focused software platform involving Python backend development, API integration, application workflows, debugging, and testing.
 
----
+### OZOnit
 
-#  Featured Projects
+Worked on a hardware and software-based project focused on object identification, categorization, and time-based identification.
 
-## 🔹 Financial Transaction Fraud Detection System
+### SwasthBachpan
 
-Developed an intelligent fraud detection system capable of analyzing banking transactions and identifying suspicious activities in real time using Machine Learning algorithms.
+Contributed to software integration for a student-focused healthcare initiative related to anemia awareness and monitoring.
 
-### Key Features
-- Fraud transaction detection
-- Real-time transaction monitoring
-- Risk analysis & prediction
-- Transaction tracking dashboard
-- Data preprocessing & analytics
+### AI Healthcare Agent
 
-### Technologies Used
-- Python
-- Django
-- Machine Learning
-- SQL
-- Data Analytics
+Developed an AI-powered healthcare application with a FastAPI backend and a web frontend. Used sentence embeddings for semantic text representation.
 
----
+Live Project: https://ai-healthcare-agent-mu.vercel.app/
 
-## 🔹 DMart Shop Monitoring System
+GitHub Repository: https://github.com/Dipali820/AI_Healthcare_Agent
 
-Built a monitoring and management system for tracking store operations, inventory activities, and product management for retail shop environments.
+## Education
 
-### Key Features
-- Inventory monitoring
-- Product management
-- Sales tracking dashboard
-- Store activity monitoring
-- Data management & reporting
+**Bachelor of Engineering in Computer Science**  
+Wainganga College of Engineering, Nagpur University  
+November 2022 – June 2025  
+SGPA: 9.36
 
-### Technologies Used
-- Python
-- Django
-- SQL
-- HTML
-- CSS
+**Diploma in Computer Engineering**  
+Government Polytechnic, Ambad  
+June 2019 – June 2022  
+Percentage: 74.37%
 
----
+## Connect With Me
 
-## 🔹 Insurance Company Data Analysis & Prediction System
+LinkedIn: https://www.linkedin.com/in/dipali-tompe-b57323268/
 
-Developed a machine learning-based system for analyzing insurance company data and predicting customer-related insights and business outcomes.
+GitHub: https://github.com/Dipali820
 
-### Key Features
-- Insurance data analysis
-- Data visualization & reporting
-- Predictive analytics
-- Customer risk prediction
-- Machine learning model implementation
+Portfolio: https://dipali-portfolio-rouge.vercel.app/
 
-### Technologies Used
-- Python
-- Pandas
-- NumPy
-- Machine Learning
-- Matplotlib
-- Seaborn
-
----
-
-## 🔹 ML Pipeline Product (Real-Time System)
-
-Built a real-time machine learning pipeline system with scalable microservice architecture for continuous data ingestion and prediction.
-
-### Key Features
-- 21+ microservices architecture
-- Real-time Kafka streaming
-- REST API integration
-- ML model deployment
-- Production-level system design
-
-### Technologies Used
-- Python
-- FastAPI
-- Kafka
-- Machine Learning
-- Docker
-
----
-
-## 🔹 AI-Based Profile Builder
-
-Developed an AI-powered multi-domain profile builder supporting insurance, healthcare, and loan-based workflows.
-
-### Key Features
-- Voice-based input (STT/TTS)
-- Multilingual support
-- LLM integrations
-- AI agents
-- Digital signature & verification
-- API Gateway integration
-
-### Technologies Used
-- Python
-- Django
-- FastAPI
-- LLMs
-- NLP
-- Prompt Engineering
-
----
-
-# 🌱 Currently Learning
-
-- Advanced Docker & Kubernetes
-- CI/CD Pipelines
-- Cloud & Scalable System Design
-- Advanced Backend Development
-- AI Agent Architectures
-
----
-
-# 📈 Career Goals
-
-- Become an AI/ML Engineer
-- Build scalable intelligent products
-- Contribute to impactful real-world AI systems
-- Continuously improve backend & AI engineering skills
-
----
-
-# 📫 Connect With Me
-
-- 💼 LinkedIn: www.linkedin.com/in/dipali-tompe-b57323268
-- 💻 GitHub: github.com/Dipali820
-- 📧 Email: dipalitompe820@gmail.com
-
----
-
-
-
-```
+Email: dipalitompe820@gmail.com
